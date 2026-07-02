@@ -1,0 +1,12 @@
+d:\Projects\NS\_NeuroMS\MQTTtest\MqttTest\NeuroMS.Mqtt\obj\Debug\net48\NeuroMS.Mqtt.csproj.AssemblyReference.cache
+d:\Projects\NS\_NeuroMS\MQTTtest\MqttTest\NeuroMS.Mqtt\obj\Debug\net48\NeuroMS.Mqtt.GeneratedMSBuildEditorConfig.editorconfig
+d:\Projects\NS\_NeuroMS\MQTTtest\MqttTest\NeuroMS.Mqtt\obj\Debug\net48\NeuroMS.Mqtt.AssemblyInfoInputs.cache
+d:\Projects\NS\_NeuroMS\MQTTtest\MqttTest\NeuroMS.Mqtt\obj\Debug\net48\NeuroMS.Mqtt.AssemblyInfo.cs
+d:\Projects\NS\_NeuroMS\MQTTtest\MqttTest\NeuroMS.Mqtt\obj\Debug\net48\NeuroMS.Mqtt.csproj.CoreCompileInputs.cache
+d:\Projects\NS\_NeuroMS\MQTTtest\MqttTest\NeuroMS.Mqtt\bin\Debug\net48\NeuroMS.Mqtt.dll
+d:\Projects\NS\_NeuroMS\MQTTtest\MqttTest\NeuroMS.Mqtt\bin\Debug\net48\NeuroMS.Mqtt.pdb
+d:\Projects\NS\_NeuroMS\MQTTtest\MqttTest\NeuroMS.Mqtt\bin\Debug\net48\MQTTnet.dll
+d:\Projects\NS\_NeuroMS\MQTTtest\MqttTest\NeuroMS.Mqtt\bin\Debug\net48\Newtonsoft.Json.dll
+d:\Projects\NS\_NeuroMS\MQTTtest\MqttTest\NeuroMS.Mqtt\obj\Debug\net48\NeuroMS..0D94DD22.Up2Date
+d:\Projects\NS\_NeuroMS\MQTTtest\MqttTest\NeuroMS.Mqtt\obj\Debug\net48\NeuroMS.Mqtt.dll
+d:\Projects\NS\_NeuroMS\MQTTtest\MqttTest\NeuroMS.Mqtt\obj\Debug\net48\NeuroMS.Mqtt.pdb

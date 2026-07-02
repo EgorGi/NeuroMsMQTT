@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MqttTest.csproj" Id="7741b053-5746-4082-aa76-2dbf6f11b954" />
+  <Project Path="NeuroMS.Mqtt\NeuroMS.Mqtt.csproj" />
+</Solution>
